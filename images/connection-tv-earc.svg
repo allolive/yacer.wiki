@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" width="760" height="500" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Connecting the AM9 Pro for 3D over VRR</title>
+  <desc>Recommended: the AM9 Pro plugged directly into the TV, and the AV receiver or soundbar on the TV's eARC port; every mode reaches the box, up to 1080p 165 Hz with VRR. Through a receiver, soundbar or splitter in the middle: it decides what the box sees; 120 Hz works if it passes VRR, the faster modes are usually lost, and without VRR passthrough Kodi does not offer the 3D over VRR mode.</desc>
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1a7f37"/></marker>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#bc4c00"/></marker>
+    <marker id="d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#57606a"/></marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="500" rx="12" fill="#ffffff"/>
+
+  <!-- Recommended -->
+  <rect x="20" y="20" width="720" height="210" rx="10" fill="#f0fff4" stroke="#1a7f37" stroke-width="2"/>
+  <text x="40" y="50" font-size="17" font-weight="700" fill="#1a7f37">Recommended: box into the TV, sound over eARC</text>
+
+  <g font-size="15" font-weight="700" text-anchor="middle">
+    <rect x="40" y="90" width="150" height="70" rx="10" fill="#2d2f33"/>
+    <text x="115" y="122" fill="#ffffff">Ugoos</text>
+    <text x="115" y="142" fill="#ffffff">AM9 Pro</text>
+
+    <rect x="305" y="75" width="170" height="100" rx="8" fill="#24292f"/>
+    <rect x="315" y="85" width="150" height="70" rx="3" fill="#3a6ea5"/>
+    <text x="390" y="125" fill="#ffffff">TV</text>
+    <rect x="370" y="175" width="40" height="8" fill="#24292f"/>
+
+    <rect x="580" y="100" width="140" height="56" rx="8" fill="#57606a"/>
+    <text x="650" y="125" fill="#ffffff">AV receiver</text>
+    <text x="650" y="144" fill="#ffffff" font-size="13" font-weight="400">or soundbar</text>
+  </g>
+  <line x1="192" y1="125" x2="300" y2="125" stroke="#1a7f37" stroke-width="5" marker-end="url(#g)"/>
+  <text x="246" y="115" font-size="12" fill="#1a7f37" text-anchor="middle" font-weight="700">HDMI 2.1</text>
+  <line x1="478" y1="128" x2="576" y2="128" stroke="#57606a" stroke-width="5" marker-end="url(#d)"/>
+  <text x="527" y="118" font-size="12" fill="#57606a" text-anchor="middle" font-weight="700">eARC</text>
+  <text x="527" y="148" font-size="12" fill="#57606a" text-anchor="middle">sound only</text>
+
+  <g font-size="13" fill="#24292f">
+    <text x="40" y="200">The box sees everything the TV offers: 1080p at 144 or 165 Hz, VRR, HDR.</text>
+    <text x="40" y="218">3D over VRR runs at the TV's fastest mode, with the least crosstalk.</text>
+  </g>
+
+  <!-- Through a device in the middle -->
+  <rect x="20" y="250" width="720" height="230" rx="10" fill="#fff8f0" stroke="#bc4c00" stroke-width="2"/>
+  <text x="40" y="280" font-size="17" font-weight="700" fill="#bc4c00">Through a receiver, soundbar or splitter</text>
+
+  <g font-size="15" font-weight="700" text-anchor="middle">
+    <rect x="40" y="320" width="150" height="70" rx="10" fill="#2d2f33"/>
+    <text x="115" y="352" fill="#ffffff">Ugoos</text>
+    <text x="115" y="372" fill="#ffffff">AM9 Pro</text>
+
+    <rect x="305" y="327" width="160" height="56" rx="8" fill="#57606a"/>
+    <text x="385" y="352" fill="#ffffff">AV receiver,</text>
+    <text x="385" y="371" fill="#ffffff" font-size="13" font-weight="400">soundbar or splitter</text>
+
+    <rect x="580" y="305" width="140" height="90" rx="8" fill="#24292f"/>
+    <rect x="590" y="315" width="120" height="62" rx="3" fill="#3a6ea5"/>
+    <text x="650" y="352" fill="#ffffff">TV</text>
+  </g>
+  <line x1="192" y1="355" x2="300" y2="355" stroke="#bc4c00" stroke-width="5" marker-end="url(#a)"/>
+  <text x="246" y="345" font-size="12" fill="#bc4c00" text-anchor="middle" font-weight="700">HDMI</text>
+  <line x1="468" y1="355" x2="576" y2="355" stroke="#bc4c00" stroke-width="5" marker-end="url(#a)"/>
+  <text x="522" y="345" font-size="12" fill="#bc4c00" text-anchor="middle" font-weight="700">HDMI</text>
+  <!-- the middle device filters what the TV offers -->
+  <text x="385" y="406" font-size="12" fill="#bc4c00" text-anchor="middle">passes on only the modes it supports</text>
+
+  <g font-size="13" fill="#24292f">
+    <text x="40" y="432">The box only sees the modes the device in the middle passes on.</text>
+    <text x="40" y="450"><tspan font-weight="700" fill="#1a7f37">Passes 120 Hz with VRR:</tspan> 3D over VRR works, at 120 Hz. 144 and 165 Hz are usually lost.</text>
+    <text x="40" y="468"><tspan font-weight="700" fill="#cf222e">No VRR passthrough:</tspan> Kodi does not offer <tspan font-style="italic">Active 3D for VRR displays</tspan> at all.</text>
+  </g>
+</svg>
